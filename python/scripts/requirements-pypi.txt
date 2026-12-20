@@ -9,7 +9,7 @@ readme-renderer==24.0
 requests==2.34.2
 requests-toolbelt==0.10.1
 six==1.17.0
-tqdm==4.66.3
+tqdm==4.70.2
 twine==1.13.0
 urllib3==1.26.20
 webencodings==0.5.1
